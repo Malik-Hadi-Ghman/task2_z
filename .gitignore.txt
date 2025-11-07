@@ -1,0 +1,27 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android / Gradle
+.gradle/
+local.properties
+
+# iOS
+DerivedData/
+
+# pub
+.pub-cache/
+
+# Firebase / Google services credentials
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
